@@ -34,13 +34,13 @@ function App() {
 
   return (
     <div className={darkMode ? 'dark' : ''}>
-      <div className="relative min-h-screen overflow-hidden bg-[#FAF6F4] text-[#4a3f45] transition-colors duration-300 dark:bg-[#262023] dark:text-[#efe7e1]">
+      <div className="relative min-h-screen overflow-hidden bg-[#F2EFF1] text-[#2B2A2E] transition-colors duration-300 dark:bg-[#1E1E22] dark:text-[#F2EFF1]">
         {/* Decoración sutil de fondo */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 -top-32 flex justify-center overflow-hidden blur-3xl"
         >
-          <div className="h-72 w-[36rem] rounded-full bg-gradient-to-b from-[#f8d7dc]/75 via-[#f1b8c4]/40 to-transparent dark:from-[#d88aa0]/20 dark:via-[#4a3f45]/25 dark:to-transparent" />
+          <div className="h-72 w-[36rem] rounded-full bg-gradient-to-b from-[#DFDADF]/80 via-[#E8E4E7]/40 to-transparent dark:from-[#A8516B]/20 dark:via-[#2F2E33]/40 dark:to-transparent" />
         </div>
 
         <main className="relative mx-auto flex min-h-screen w-full max-w-md flex-col justify-between px-5 py-8 sm:py-12">
@@ -50,12 +50,12 @@ function App() {
               <button
                 type="button"
                 onClick={handleShare}
-                className="inline-flex items-center gap-1.5 rounded-full border border-[#f1b8c4]/70 bg-white/90 px-3.5 py-1.5 text-xs font-medium text-[#4a3f45] shadow-xs backdrop-blur-sm transition hover:border-[#d88aa0] hover:bg-white active:scale-95 dark:border-[#d88aa0]/30 dark:bg-[#4a3f45]/60 dark:text-[#f8d7dc] dark:hover:bg-[#4a3f45]"
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#D8D3D6] bg-white/95 px-3.5 py-1.5 text-xs font-medium text-[#2B2A2E] shadow-xs backdrop-blur-sm transition hover:border-[#A8516B] hover:bg-white active:scale-95 dark:border-[#454247] dark:bg-[#2F2E33]/90 dark:text-[#F2EFF1] dark:hover:border-[#A8516B] dark:hover:bg-[#3C3A40]"
                 aria-label="Compartir página de enlaces"
               >
                 {copied ? (
                   <>
-                    <Check className="h-3.5 w-3.5 text-[#d88aa0] dark:text-[#f1b8c4]" />
+                    <Check className="h-3.5 w-3.5 text-[#A8516B]" />
                     <span>¡Enlace copiado!</span>
                   </>
                 ) : (
@@ -69,7 +69,7 @@ function App() {
               <button
                 type="button"
                 onClick={() => setDarkMode((prev) => !prev)}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#f1b8c4]/70 bg-white/90 text-[#4a3f45] shadow-xs backdrop-blur-sm transition hover:border-[#d88aa0] hover:bg-white active:scale-95 dark:border-[#d88aa0]/30 dark:bg-[#4a3f45]/60 dark:text-[#f8d7dc] dark:hover:bg-[#4a3f45]"
+                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#D8D3D6] bg-white/95 text-[#2B2A2E] shadow-xs backdrop-blur-sm transition hover:border-[#A8516B] hover:bg-white active:scale-95 dark:border-[#454247] dark:bg-[#2F2E33]/90 dark:text-[#F2EFF1] dark:hover:border-[#A8516B] dark:hover:bg-[#3C3A40]"
                 aria-label={darkMode ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
               >
                 {darkMode ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
@@ -78,24 +78,24 @@ function App() {
 
             {/* Cabecera de perfil */}
             <header className="flex flex-col items-center text-center">
-              <div className="relative mb-4 rounded-full bg-gradient-to-tr from-[#4a3f45] via-[#d88aa0] to-[#f1b8c4] p-1 shadow-md shadow-[#d88aa0]/25">
+              <div className="relative mb-4 rounded-full bg-[#A8516B] p-1 shadow-md shadow-[#A8516B]/20">
                 {PROFILE.avatarUrl ? (
                   <img
                     src={PROFILE.avatarUrl}
                     alt={PROFILE.name}
-                    className="h-24 w-24 rounded-full border-2 border-white bg-[#efe7e1] object-contain p-2.5 dark:border-[#262023] dark:bg-[#f8d7dc]"
+                    className="h-24 w-24 rounded-full border-2 border-white bg-white object-contain p-2.5 dark:border-[#1E1E22] dark:bg-[#F2EFF1]"
                   />
                 ) : (
-                  <div className="flex h-24 w-24 items-center justify-center rounded-full border-2 border-white bg-[#4a3f45] text-2xl font-bold tracking-tight text-[#f8d7dc] dark:border-[#262023] dark:bg-[#4a3f45]">
+                  <div className="flex h-24 w-24 items-center justify-center rounded-full border-2 border-white bg-[#2B2A2E] text-2xl font-bold tracking-tight text-[#F2EFF1] dark:border-[#1E1E22] dark:bg-[#2F2E33]">
                     {PROFILE.initials}
                   </div>
                 )}
               </div>
 
-              <h1 className="text-xl font-bold tracking-tight text-[#4a3f45] dark:text-[#efe7e1]">
+              <h1 className="text-xl font-bold tracking-tight text-[#2B2A2E] dark:text-[#F2EFF1]">
                 {PROFILE.name}
               </h1>
-              <p className="mt-2.5 max-w-xs text-sm leading-relaxed text-[#4a3f45]/80 dark:text-[#f8d7dc]/85">
+              <p className="mt-2.5 max-w-xs text-sm leading-relaxed text-[#5E575B] dark:text-[#B8B3B6]">
                 {PROFILE.bio}
               </p>
             </header>
@@ -130,8 +130,8 @@ function App() {
                   rel="noopener noreferrer"
                   className={`group flex items-center justify-between rounded-2xl px-4 py-3.5 transition duration-200 hover:-translate-y-0.5 active:scale-[0.98] ${
                     link.featured
-                      ? 'bg-gradient-to-r from-[#4a3f45] via-[#8f6272] to-[#d88aa0] text-white shadow-md shadow-[#4a3f45]/20 hover:from-[#3d3439] hover:to-[#cc7b92] hover:shadow-lg hover:shadow-[#d88aa0]/30 dark:border dark:border-[#f1b8c4]/25 dark:from-[#6b4856] dark:via-[#966173] dark:to-[#c97c93] dark:shadow-black/30 dark:hover:from-[#785160] dark:hover:to-[#d88aa0]'
-                      : 'border border-[#f1b8c4]/70 bg-white/95 text-[#4a3f45] shadow-xs backdrop-blur-sm hover:border-[#d88aa0] hover:bg-white hover:shadow-md dark:border-[#d88aa0]/25 dark:bg-[#4a3f45]/55 dark:text-[#efe7e1] dark:hover:border-[#f1b8c4]/55 dark:hover:bg-[#4a3f45]/80'
+                      ? 'bg-[#A8516B] text-white shadow-md shadow-[#A8516B]/25 hover:bg-[#91435A] hover:shadow-lg hover:shadow-[#A8516B]/30 dark:border dark:border-[#A8516B] dark:bg-[#A8516B] dark:shadow-black/35 dark:hover:bg-[#91435A]'
+                      : 'border border-[#DCD7DA] bg-white/95 text-[#2B2A2E] shadow-xs backdrop-blur-sm hover:border-[#A8516B] hover:bg-white hover:shadow-md dark:border-[#454247] dark:bg-[#2F2E33]/90 dark:text-[#F2EFF1] dark:hover:border-[#A8516B] dark:hover:bg-[#3C3A40]'
                   }`}
                 >
                   <div className="flex min-w-0 items-center gap-3.5">
@@ -139,7 +139,7 @@ function App() {
                       className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition ${
                         link.featured
                           ? 'bg-white/15 text-white'
-                          : 'bg-[#f8d7dc]/65 text-[#4a3f45] group-hover:bg-[#f1b8c4]/60 dark:bg-[#262023]/80 dark:text-[#f1b8c4] dark:group-hover:bg-[#d88aa0]/30'
+                          : 'bg-[#F2EFF1] text-[#A8516B] group-hover:bg-[#A8516B] group-hover:text-white dark:bg-[#1E1E22] dark:text-[#A8516B] dark:group-hover:bg-[#A8516B] dark:group-hover:text-white'
                       }`}
                     >
                       <BrandIcon id={link.icon} className="h-5 w-5" />
@@ -151,7 +151,7 @@ function App() {
                           {link.title}
                         </span>
                         {link.badge && (
-                          <span className="inline-flex items-center gap-1 rounded-full border border-[#f8d7dc]/40 bg-[#f8d7dc]/20 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white">
+                          <span className="inline-flex items-center gap-1 rounded-full border border-[#F2EFF1]/40 bg-[#F2EFF1]/20 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white">
                             <Sparkles className="h-2.5 w-2.5" />
                             {link.badge}
                           </span>
@@ -160,8 +160,8 @@ function App() {
                       <p
                         className={`truncate text-xs ${
                           link.featured
-                            ? 'text-[#f8d7dc]'
-                            : 'text-[#4a3f45]/70 dark:text-[#f8d7dc]/75'
+                            ? 'text-[#F2EFF1]'
+                            : 'text-[#5E575B] dark:text-[#B8B3B6]'
                         }`}
                       >
                         {link.subtitle}
@@ -172,8 +172,8 @@ function App() {
                   <ArrowUpRight
                     className={`h-4 w-4 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${
                       link.featured
-                        ? 'text-[#f8d7dc] group-hover:text-white'
-                        : 'text-[#d88aa0] group-hover:text-[#4a3f45] dark:text-[#f1b8c4]/80 dark:group-hover:text-[#f8d7dc]'
+                        ? 'text-[#F2EFF1] group-hover:text-white'
+                        : 'text-[#8C8489] group-hover:text-[#A8516B] dark:text-[#B8B3B6] dark:group-hover:text-[#A8516B]'
                     }`}
                   />
                 </a>
@@ -182,10 +182,10 @@ function App() {
           </div>
 
           {/* Pie de página */}
-          <footer className="mt-10 flex flex-col items-center gap-1.5 text-center text-xs text-[#4a3f45]/75 dark:text-[#f8d7dc]/75">
+          <footer className="mt-10 flex flex-col items-center gap-1.5 text-center text-xs text-[#5E575B] dark:text-[#B8B3B6]">
             {PROFILE.location && (
               <p className="inline-flex items-center gap-1 font-medium">
-                <MapPin className="h-3.5 w-3.5 text-[#d88aa0] dark:text-[#f1b8c4]" />
+                <MapPin className="h-3.5 w-3.5 text-[#A8516B]" />
                 <span>{PROFILE.location}</span>
               </p>
             )}

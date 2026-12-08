@@ -1,4 +1,4 @@
-import { Briefcase, Globe } from 'lucide-react'
+import { Briefcase, ClipboardList, Globe } from 'lucide-react'
 
 export function LinkedInIcon({ className = 'w-5 h-5' }) {
   return (
@@ -59,6 +59,9 @@ export function BrandIcon({ id, className = 'w-5 h-5' }) {
       return <GitHubIcon className={className} />
     case 'portfolio':
       return <Briefcase className={className} />
+    case 'services':
+    case 'trello':
+      return <ClipboardList className={className} />
     case 'globe':
     default:
       return <Globe className={className} />
